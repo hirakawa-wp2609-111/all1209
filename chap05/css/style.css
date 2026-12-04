@@ -1,0 +1,122 @@
+body {
+  margin: 40px;
+  font-family: sans-serif;
+  color: #333;
+}
+
+h1 {
+  font-size: 20px;
+}
+
+/* 問1 評価バッジ */
+.result {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.result-score {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.badge {
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 48px;
+  text-align: center;
+}
+
+.badge.is-a {
+  background: #e6a700;
+}
+
+.badge.is-b {
+  background: #2e7dd7;
+}
+
+.badge.is-c {
+  background: #3a9a5b;
+}
+
+.badge.is-d {
+  background: #999;
+}
+
+.note {
+  color: #d33;
+}
+
+/* 問2 ページ送り */
+.pagination {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination a,
+.pagination span {
+  min-width: 40px;
+  padding: 8px 12px;
+  border: 1px solid #2e7dd7;
+  border-radius: 4px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.pagination a {
+  color: #2e7dd7;
+}
+
+.pagination a:hover {
+  background: #eaf2fc;
+}
+
+.pagination .is-current {
+  background: #2e7dd7;
+  color: #fff;
+}
+
+/* 問3 九九の表 */
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  width: 44px;
+  height: 36px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+th {
+  background: #f2f2f2;
+}
+
+.kuku .is-same {
+  background: #fff3c4;
+  font-weight: bold;
+}
+
+/* 問4 生年月日のセレクトボックス */
+.birthday {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.birthday p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.birthday select {
+  padding: 6px 8px;
+  font-size: 16px;
+}
