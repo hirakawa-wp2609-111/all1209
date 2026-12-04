@@ -17,8 +17,25 @@
 //   <p class="result-score">78点</p>
 //   <span class="badge is-b">B</span>
 
-$score = 78;
+$score = 59;
+$class_name = '';
+$grade = '';
+if($score >= 80){
+  $class_name = 'a';
+    $grade = 'A';
+} else if($score >= 70){
+    $class_name = 'b';
+    $grade = 'B';
+} else if($score >= 60){
+    $class_name = 'c';
+    $grade = 'C';
+} else {
+    $class_name = 'd';
+    $grade = 'D';
+}
 ?>
+
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -32,9 +49,33 @@ $score = 78;
 
   <div class="result">
     <!-- ここに、点数とバッジを出力する -->
+<?php if($score >= 80): ?>
+  <p class="result-score"><?php echo $score; ?>点</p>
+   <span class="badge is-a">A</span>
 
+<?php elseif($score >= 70): ?>
+<p class="result-score"><?php echo $score; ?>点</p>
+   <span class="badge is-b">B</span>
+
+<?php elseif($score >= 60): ?>
+ <p class="result-score"><?php echo $score; ?>点</p>
+   <span class="badge is-c">C</span>
+
+<?php else: ?>
+<p class="result-score"><?php echo $score; ?>点</p>
+   <span class="badge is-d">D</span>
+  <p class="note">再テストがあります</p>
+<?php endif; ?>
   </div>
 
+  <div class = "result">
+    <p class="result-score"><?php echo $score; ?>点</p>
+    <span class="badge is-<?php echo
+    $class_name; ?>"><?php echo $grade; ?></span>
+    <?php if($score < 60): ?>
+      <p class="note">再テストがあります</p>
+    <?php endif; ?>
+  </div>
   <!-- ここに、60点未満のときだけ <p class="note">再テストがあります</p> を出力する -->
 
 </body>

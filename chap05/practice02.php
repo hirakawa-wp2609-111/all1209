@@ -22,6 +22,8 @@
 //   （5〜7も同じ）
 //   <a href="?page=4">次へ</a>
 
+
+
 $currentPage = 3;
 $totalPages = 7;
 ?>
@@ -39,6 +41,21 @@ $totalPages = 7;
   <nav class="pagination">
     <!-- ここに、「前へ」・ページ番号・「次へ」を出力する -->
 
+    <?php if($currentPage > 1): ?>
+      <a href="?page=<?php echo $currentPage - 1; ?>">前へ</a>
+    <?php endif; ?>
+
+    <?php for($i = 1; $i <= $totalPages; $i++): ?>
+      <?php if($i === $currentPage): ?>
+        <span class="is-current"><?php echo $i; ?></span>
+      <?php else: ?>
+        <a href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
+      <?php endif; ?>
+    <?php endfor; ?>
+
+    <?php if($currentPage < $totalPages): ?>
+      <a href="?page=<?php echo $currentPage + 1; ?>">次へ</a>
+    <?php endif; ?>
   </nav>
 </body>
 </html>
