@@ -44,21 +44,32 @@ $selectedDay = 15;
     <label>
       <select name="year">
         <!-- ここに、年の option を出力する -->
-
+        <?php for($year = $maxYear ; $year >= $minYear; $year--): ?>
+          <option value="<?php echo $year; ?>" <?php echo $year ===
+          $selectedYear ? 'selected' : '';?>><?php echo $year; ?></option>
+          <?php endfor; ?>
       </select>
       年
     </label>
     <label>
       <select name="month">
         <!-- ここに、月の option を出力する -->
-
+        <?php for($month = 1 ; $month <= 12; $month++): ?>
+          <option value="<?php echo $month; ?>" <?php echo $month ===
+          $selectedMonth ? 'selected' : '';?>><?php echo $month; ?>
+          </option>
+          <?php endfor; ?>
       </select>
       月
     </label>
     <label>
       <select name="day">
         <!-- ここに、日の option を出力する -->
-
+ <?php for($date = 1 ; $date <= 31; $date++): ?>
+          <option value="<?php echo $date; ?>" <?php echo $date ===
+          $selectedDay ? 'selected' : '';?>><?php echo $day; ?>
+          </option>
+          <?php endfor; ?>
       </select>
       日
     </label>
