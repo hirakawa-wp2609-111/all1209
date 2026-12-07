@@ -1,0 +1,112 @@
+body {
+  margin: 40px;
+  font-family: sans-serif;
+  color: #333;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+/* 問1 店名のナビ */
+.shop-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.shop-nav a {
+  display: block;
+  padding: 8px 14px;
+  border: 1px solid #c8501e;
+  border-radius: 20px;
+  color: #c8501e;
+  text-decoration: none;
+}
+
+.shop-nav a:hover {
+  background: #fdeee6;
+}
+
+/* 問2 店ごとのメニュー */
+.shop {
+  margin-top: 40px;
+}
+
+.shop h2 {
+  padding-bottom: 4px;
+  border-bottom: 2px solid #c8501e;
+  font-size: 18px;
+}
+
+.shop-info {
+  font-size: 14px;
+}
+
+.menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-item {
+  width: 200px;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.menu-category {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #f2f2f2;
+  font-size: 12px;
+}
+
+.menu-name {
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+.menu-price {
+  margin: 0;
+  color: #c8501e;
+}
+
+/* 問3 在庫による表示の出し分け */
+.stock {
+  margin: 8px 0 0;
+  color: #3a9a5b;
+  font-size: 14px;
+}
+
+.stock.is-few {
+  color: #d33;
+  font-weight: bold;
+}
+
+.stock.is-sold-out {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #999;
+  color: #fff;
+}
+
+/* 問4 メニューの品数 */
+.shop-count {
+  margin-left: 12px;
+  color: #777;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+/* 問5 注文できる商品の数 */
+.shop-summary {
+  font-weight: bold;
+}
