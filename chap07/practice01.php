@@ -181,14 +181,18 @@ include 'functions.php';
       <p class="shop-summary">いま注文できる商品：<?php echo $orderable; ?>品</p>
 
       <!-- 問4 ここに、いちばん安い商品を出力する -->
+<?php $cheapest = find_cheapest_item($shop['menu']);
 
+?>
+<p class="shop-cheapest">いちばん安い商品：<?php echo $cheapest['name'] ?> (<?php echo format_price($cheapest['price'])?></p>
     </section>
   <?php endforeach; ?>
 
   <section class="feature" id="sweets">
     <!-- 問5 ここに、見出しとスイーツの商品の一覧を出力する -->
-
-  </section>
+<h2>スイーツ特集<span class="shop-count">全3品</span></h2>
+  
+</section>
 
   <section class="feature" id="order">
     <h2>注文の合計</h2>
@@ -205,7 +209,8 @@ include 'functions.php';
       <?php endforeach; ?>
     </table>
     <!-- 問6 ここに、注文の合計を出力する -->
-
+<?php $total = calc_order_total($shops,$order);?>
+<p class="order-total">合計:<?php echo format_price($total); ?></p>
   </section>
 </body>
 </html>
